@@ -1,0 +1,516 @@
+déc. 10, 2026 6:30:02 PM org.example.Dealership main
+INFO: main() called: starting Car Dealership application
+déc. 10, 2026 6:30:02 PM org.example.Dealership loadVehicles
+INFO: loadVehicles() called: reading vehicles.txt
+déc. 10, 2026 6:30:02 PM org.example.Dealership parseVehicle
+INFO: parseVehicle() called for line: VEHICLE#Toyota Corolla#5500000#4#75000#HYBRID
+déc. 10, 2026 6:30:02 PM org.example.Vehicle <init>
+INFO: Creating Vehicle: Toyota Corolla
+déc. 10, 2026 6:30:02 PM org.example.Vehicle compareTo
+INFO: compareTo() called comparing Toyota Corolla with Toyota Corolla
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Toyota Corolla
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Toyota Corolla
+déc. 10, 2026 6:30:02 PM org.example.Dealership parseVehicle
+INFO: parseVehicle() called for line: VEHICLE#Volkswagen Golf#4200000#6#120000#DIESEL
+déc. 10, 2026 6:30:02 PM org.example.Vehicle <init>
+INFO: Creating Vehicle: Volkswagen Golf
+déc. 10, 2026 6:30:02 PM org.example.Vehicle compareTo
+INFO: compareTo() called comparing Volkswagen Golf with Toyota Corolla
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Volkswagen Golf
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Toyota Corolla
+déc. 10, 2026 6:30:02 PM org.example.Dealership parseVehicle
+INFO: parseVehicle() called for line: VEHICLE#Ford Focus#3100000#8#145000#PETROL
+déc. 10, 2026 6:30:02 PM org.example.Vehicle <init>
+INFO: Creating Vehicle: Ford Focus
+déc. 10, 2026 6:30:02 PM org.example.Vehicle compareTo
+INFO: compareTo() called comparing Ford Focus with Toyota Corolla
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Ford Focus
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Toyota Corolla
+déc. 10, 2026 6:30:02 PM org.example.Vehicle compareTo
+INFO: compareTo() called comparing Ford Focus with Volkswagen Golf
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Ford Focus
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Volkswagen Golf
+déc. 10, 2026 6:30:02 PM org.example.Dealership parseVehicle
+INFO: parseVehicle() called for line: VEHICLE#BMW 320d#7800000#3#60000#DIESEL
+déc. 10, 2026 6:30:02 PM org.example.Vehicle <init>
+INFO: Creating Vehicle: BMW 320d
+déc. 10, 2026 6:30:02 PM org.example.Vehicle compareTo
+INFO: compareTo() called comparing BMW 320d with Volkswagen Golf
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for BMW 320d
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Volkswagen Golf
+déc. 10, 2026 6:30:02 PM org.example.Vehicle compareTo
+INFO: compareTo() called comparing BMW 320d with Toyota Corolla
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for BMW 320d
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Toyota Corolla
+déc. 10, 2026 6:30:02 PM org.example.Dealership parseVehicle
+INFO: parseVehicle() called for line: VEHICLE#Opel Astra#2200000#11#190000#PETROL
+déc. 10, 2026 6:30:02 PM org.example.Vehicle <init>
+INFO: Creating Vehicle: Opel Astra
+déc. 10, 2026 6:30:02 PM org.example.Vehicle compareTo
+INFO: compareTo() called comparing Opel Astra with Volkswagen Golf
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Opel Astra
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Volkswagen Golf
+déc. 10, 2026 6:30:02 PM org.example.Vehicle compareTo
+INFO: compareTo() called comparing Opel Astra with Ford Focus
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Opel Astra
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Ford Focus
+déc. 10, 2026 6:30:02 PM org.example.Dealership parseVehicle
+INFO: parseVehicle() called for line: ELECTRIC#Nissan Leaf#4800000#5#65000#HYBRID#40#no
+déc. 10, 2026 6:30:02 PM org.example.Vehicle <init>
+INFO: Creating Vehicle: Nissan Leaf
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle <init>
+INFO: Creating ElectricVehicle: Nissan Leaf (batteryCapacity=40, hasHeatPump=false)
+déc. 10, 2026 6:30:02 PM org.example.Vehicle compareTo
+INFO: compareTo() called comparing Nissan Leaf with Volkswagen Golf
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Nissan Leaf
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Volkswagen Golf
+déc. 10, 2026 6:30:02 PM org.example.Vehicle compareTo
+INFO: compareTo() called comparing Nissan Leaf with Toyota Corolla
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Nissan Leaf
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Toyota Corolla
+déc. 10, 2026 6:30:02 PM org.example.Dealership parseVehicle
+INFO: parseVehicle() called for line: ELECTRIC#Tesla Model 3#11500000#2#38000#HYBRID#75#yes
+déc. 10, 2026 6:30:02 PM org.example.Vehicle <init>
+INFO: Creating Vehicle: Tesla Model 3
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle <init>
+INFO: Creating ElectricVehicle: Tesla Model 3 (batteryCapacity=75, hasHeatPump=true)
+déc. 10, 2026 6:30:02 PM org.example.Vehicle compareTo
+INFO: compareTo() called comparing Tesla Model 3 with Volkswagen Golf
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Tesla Model 3
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Volkswagen Golf
+déc. 10, 2026 6:30:02 PM org.example.Vehicle compareTo
+INFO: compareTo() called comparing Tesla Model 3 with Toyota Corolla
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Tesla Model 3
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Toyota Corolla
+déc. 10, 2026 6:30:02 PM org.example.Vehicle compareTo
+INFO: compareTo() called comparing Tesla Model 3 with BMW 320d
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Tesla Model 3
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for BMW 320d
+déc. 10, 2026 6:30:02 PM org.example.Dealership parseVehicle
+INFO: parseVehicle() called for line: ELECTRIC#Renault Zoe#3900000#6#82000#HYBRID#52#yes
+déc. 10, 2026 6:30:02 PM org.example.Vehicle <init>
+INFO: Creating Vehicle: Renault Zoe
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle <init>
+INFO: Creating ElectricVehicle: Renault Zoe (batteryCapacity=52, hasHeatPump=true)
+déc. 10, 2026 6:30:02 PM org.example.Vehicle compareTo
+INFO: compareTo() called comparing Renault Zoe with Volkswagen Golf
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Renault Zoe
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Volkswagen Golf
+déc. 10, 2026 6:30:02 PM org.example.Vehicle compareTo
+INFO: compareTo() called comparing Renault Zoe with Toyota Corolla
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Renault Zoe
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Toyota Corolla
+déc. 10, 2026 6:30:02 PM org.example.Vehicle compareTo
+INFO: compareTo() called comparing Renault Zoe with Nissan Leaf
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Renault Zoe
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Nissan Leaf
+déc. 10, 2026 6:30:02 PM org.example.Dealership parseVehicle
+INFO: parseVehicle() called for line: ELECTRIC#Kia EV6#13200000#1#15000#HYBRID#77#yes
+déc. 10, 2026 6:30:02 PM org.example.Vehicle <init>
+INFO: Creating Vehicle: Kia EV6
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle <init>
+INFO: Creating ElectricVehicle: Kia EV6 (batteryCapacity=77, hasHeatPump=true)
+déc. 10, 2026 6:30:02 PM org.example.Vehicle compareTo
+INFO: compareTo() called comparing Kia EV6 with Volkswagen Golf
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Kia EV6
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Volkswagen Golf
+déc. 10, 2026 6:30:02 PM org.example.Vehicle compareTo
+INFO: compareTo() called comparing Kia EV6 with Toyota Corolla
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Kia EV6
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Toyota Corolla
+déc. 10, 2026 6:30:02 PM org.example.Vehicle compareTo
+INFO: compareTo() called comparing Kia EV6 with BMW 320d
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Kia EV6
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for BMW 320d
+déc. 10, 2026 6:30:02 PM org.example.Vehicle compareTo
+INFO: compareTo() called comparing Kia EV6 with Tesla Model 3
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Kia EV6
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Tesla Model 3
+déc. 10, 2026 6:30:02 PM org.example.Dealership parseVehicle
+INFO: parseVehicle() called for line: ELECTRIC#VW ID.3#7100000#4#54000#HYBRID#58#no
+déc. 10, 2026 6:30:02 PM org.example.Vehicle <init>
+INFO: Creating Vehicle: VW ID.3
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle <init>
+INFO: Creating ElectricVehicle: VW ID.3 (batteryCapacity=58, hasHeatPump=false)
+déc. 10, 2026 6:30:02 PM org.example.Vehicle compareTo
+INFO: compareTo() called comparing VW ID.3 with Volkswagen Golf
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for VW ID.3
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Volkswagen Golf
+déc. 10, 2026 6:30:02 PM org.example.Vehicle compareTo
+INFO: compareTo() called comparing VW ID.3 with Toyota Corolla
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for VW ID.3
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Toyota Corolla
+déc. 10, 2026 6:30:02 PM org.example.Vehicle compareTo
+INFO: compareTo() called comparing VW ID.3 with Tesla Model 3
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for VW ID.3
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Tesla Model 3
+déc. 10, 2026 6:30:02 PM org.example.Vehicle compareTo
+INFO: compareTo() called comparing VW ID.3 with BMW 320d
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for VW ID.3
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for BMW 320d
+déc. 10, 2026 6:30:02 PM org.example.Dealership runReport
+INFO: runReport() called: generating dealership report
+déc. 10, 2026 6:30:02 PM org.example.Dealership appendFleetAverage
+INFO: appendFleetAverage() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getKm
+INFO: getKm() called for vehicle id=5
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getKm
+INFO: getKm() called for vehicle id=3
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getKm
+INFO: getKm() called for vehicle id=2
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getKm
+INFO: getKm() called for vehicle id=8
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getKm
+INFO: getKm() called for vehicle id=6
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getKm
+INFO: getKm() called for vehicle id=1
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getKm
+INFO: getKm() called for vehicle id=10
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getKm
+INFO: getKm() called for vehicle id=4
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getKm
+INFO: getKm() called for vehicle id=7
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getKm
+INFO: getKm() called for vehicle id=9
+déc. 10, 2026 6:30:02 PM org.example.Dealership appendCheapest
+INFO: appendCheapest() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle toString
+INFO: toString() called for Opel Astra
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Opel Astra
+déc. 10, 2026 6:30:02 PM org.example.Vehicle averageKmPerYear
+INFO: averageKmPerYear() called for Opel Astra
+déc. 10, 2026 6:30:02 PM org.example.Dealership appendTopElectric
+INFO: appendTopElectric() called
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Nissan Leaf
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Renault Zoe
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for VW ID.3
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Nissan Leaf
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Tesla Model 3
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for VW ID.3
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Kia EV6
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Tesla Model 3
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getBrand
+INFO: getBrand() called for vehicle id=9
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getModel
+INFO: getModel() called for vehicle id=9
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getBatteryCapacity
+INFO: getBatteryCapacity() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle averageKmPerYear
+INFO: averageKmPerYear() called for Kia EV6
+déc. 10, 2026 6:30:02 PM org.example.Dealership appendTotalValue
+INFO: appendTotalValue() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Opel Astra
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Ford Focus
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Volkswagen Golf
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Renault Zoe
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Nissan Leaf
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Toyota Corolla
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for VW ID.3
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for BMW 320d
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Tesla Model 3
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Kia EV6
+déc. 10, 2026 6:30:02 PM org.example.Dealership appendFilteredHybrids
+INFO: appendFilteredHybrids() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Opel Astra
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Ford Focus
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Volkswagen Golf
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Renault Zoe
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Nissan Leaf
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Toyota Corolla
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for VW ID.3
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for BMW 320d
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Tesla Model 3
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Kia EV6
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFuelType
+INFO: getFuelType() called for vehicle id=5
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFuelType
+INFO: getFuelType() called for vehicle id=3
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFuelType
+INFO: getFuelType() called for vehicle id=2
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFuelType
+INFO: getFuelType() called for vehicle id=8
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Renault Zoe
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle toString
+INFO: ElectricVehicle.toString() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle toString
+INFO: toString() called for Renault Zoe
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Renault Zoe
+déc. 10, 2026 6:30:02 PM org.example.Vehicle averageKmPerYear
+INFO: averageKmPerYear() called for Renault Zoe
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFuelType
+INFO: getFuelType() called for vehicle id=6
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Nissan Leaf
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle toString
+INFO: ElectricVehicle.toString() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle toString
+INFO: toString() called for Nissan Leaf
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Nissan Leaf
+déc. 10, 2026 6:30:02 PM org.example.Vehicle averageKmPerYear
+INFO: averageKmPerYear() called for Nissan Leaf
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFuelType
+INFO: getFuelType() called for vehicle id=1
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Toyota Corolla
+déc. 10, 2026 6:30:02 PM org.example.Vehicle toString
+INFO: toString() called for Toyota Corolla
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Toyota Corolla
+déc. 10, 2026 6:30:02 PM org.example.Vehicle averageKmPerYear
+INFO: averageKmPerYear() called for Toyota Corolla
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFuelType
+INFO: getFuelType() called for vehicle id=10
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for VW ID.3
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFuelType
+INFO: getFuelType() called for vehicle id=4
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFuelType
+INFO: getFuelType() called for vehicle id=7
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Tesla Model 3
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFuelType
+INFO: getFuelType() called for vehicle id=9
+déc. 10, 2026 6:30:02 PM org.example.ElectricVehicle getFinalPrice
+INFO: ElectricVehicle.getFinalPrice() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Kia EV6
+déc. 10, 2026 6:30:02 PM org.example.Dealership appendYoungCount
+INFO: appendYoungCount() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getAge
+INFO: getAge() called for vehicle id=5
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getAge
+INFO: getAge() called for vehicle id=3
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getAge
+INFO: getAge() called for vehicle id=2
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getAge
+INFO: getAge() called for vehicle id=8
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getAge
+INFO: getAge() called for vehicle id=6
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getAge
+INFO: getAge() called for vehicle id=1
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getAge
+INFO: getAge() called for vehicle id=10
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getAge
+INFO: getAge() called for vehicle id=4
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getAge
+INFO: getAge() called for vehicle id=7
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getAge
+INFO: getAge() called for vehicle id=9
+déc. 10, 2026 6:30:02 PM org.example.Dealership appendDiscountSimulation
+INFO: appendDiscountSimulation() called
+déc. 10, 2026 6:30:02 PM org.example.Vehicle compareTo
+INFO: compareTo() called comparing Opel Astra with Toyota Corolla
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Opel Astra
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Toyota Corolla
+déc. 10, 2026 6:30:02 PM org.example.Vehicle compareTo
+INFO: compareTo() called comparing Opel Astra with Volkswagen Golf
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Opel Astra
+déc. 10, 2026 6:30:02 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Volkswagen Golf
+déc. 10, 2026 6:30:03 PM org.example.Vehicle compareTo
+INFO: compareTo() called comparing Opel Astra with Ford Focus
+déc. 10, 2026 6:30:03 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Opel Astra
+déc. 10, 2026 6:30:03 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Ford Focus
+déc. 10, 2026 6:30:03 PM org.example.Vehicle compareTo
+INFO: compareTo() called comparing Opel Astra with Opel Astra
+déc. 10, 2026 6:30:03 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Opel Astra
+déc. 10, 2026 6:30:03 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Opel Astra
+déc. 10, 2026 6:30:03 PM org.example.Vehicle applyDiscount
+INFO: applyDiscount(10) called for Opel Astra
+déc. 10, 2026 6:30:03 PM org.example.Vehicle compareTo
+INFO: compareTo() called comparing Opel Astra with Toyota Corolla
+déc. 10, 2026 6:30:03 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Opel Astra
+déc. 10, 2026 6:30:03 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Toyota Corolla
+déc. 10, 2026 6:30:03 PM org.example.Vehicle compareTo
+INFO: compareTo() called comparing Opel Astra with Volkswagen Golf
+déc. 10, 2026 6:30:03 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Opel Astra
+déc. 10, 2026 6:30:03 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Volkswagen Golf
+déc. 10, 2026 6:30:03 PM org.example.Vehicle compareTo
+INFO: compareTo() called comparing Opel Astra with Ford Focus
+déc. 10, 2026 6:30:03 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Opel Astra
+déc. 10, 2026 6:30:03 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Ford Focus
+déc. 10, 2026 6:30:03 PM org.example.Vehicle getBrand
+INFO: getBrand() called for vehicle id=5
+déc. 10, 2026 6:30:03 PM org.example.Vehicle getModel
+INFO: getModel() called for vehicle id=5
+déc. 10, 2026 6:30:03 PM org.example.Vehicle getFinalPrice
+INFO: getFinalPrice() called for Opel Astra
